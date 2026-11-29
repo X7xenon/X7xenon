@@ -71,8 +71,8 @@
 
 <div align="center">
 
-<img src="./stats.svg" height="165" alt="GitHub Stats" />
-<img src="./languages.svg" height="165" alt="Top Languages" />
+<img src="./stats.svg" height="190" alt="GitHub Stats" />
+<img src="./languages.svg" height="190" alt="Top Languages" />
 
 </div>
 

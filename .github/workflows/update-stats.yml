@@ -2,8 +2,12 @@
 
 on:
   schedule:
-    - cron: '0 0 * * 0'
+    - cron: '0 0 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/scripts/generate_svgs.py'
+      - '.github/workflows/update-stats.yml'
 
 permissions:
   contents: write
@@ -21,6 +25,9 @@ jobs:
           python-version: '3.11'
 
       - name: Generate Nothing Dot SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
         run: |
           python .github/scripts/generate_svgs.py
 
