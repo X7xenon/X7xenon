@@ -48,13 +48,13 @@
 
   <rect x="330" y="15" width="128" height="24" rx="12" class="pill-bg" />
   <circle cx="343" cy="27" r="2.8" fill="#00E676" class="pulse" />
-  <text x="353" y="30" class="pill-text">SYNC · 2026.12.01</text>
+  <text x="353" y="30" class="pill-text">SYNC · 2026.12.02</text>
 
   <line x1="22" y1="48" x2="458" y2="48" stroke="#181820" stroke-width="1" />
 
   <!-- KPI Grid -->
   <g transform="translate(24, 65)">
-    <text x="0" y="23" class="ndot-num">96</text>
+    <text x="0" y="23" class="ndot-num">99</text>
     <text x="0" y="40" class="mono-sub">CONTRIBS (1Y)</text>
   </g>
   <line x1="134" y1="64" x2="134" y2="108" stroke="#16161E" stroke-width="1" />
@@ -66,7 +66,7 @@
   <line x1="248" y1="64" x2="248" y2="108" stroke="#16161E" stroke-width="1" />
 
   <g transform="translate(262, 65)">
-    <text x="0" y="23" class="ndot-num">12</text>
+    <text x="0" y="23" class="ndot-num">14</text>
     <text x="0" y="40" class="mono-sub">PUBLIC REPOS</text>
   </g>
   <line x1="362" y1="64" x2="362" y2="108" stroke="#16161E" stroke-width="1" />
@@ -80,7 +80,7 @@
 
   <!-- 52-Week Dot-Matrix Activity Telemetry -->
   <text x="24" y="138" class="mono-sub">ACTIVITY PULSE // 52W</text>
-  <text x="456" y="138" text-anchor="end" class="mono-meta">21 ACTIVE DAYS · PEAK 26/WK</text>
+  <text x="456" y="138" text-anchor="end" class="mono-meta">22 ACTIVE DAYS · PEAK 26/WK</text>
 
   <g>
     <circle cx="26.0" cy="190.0" r="1.35" fill="#1B1B24" />
@@ -371,8 +371,8 @@
     <circle cx="420.4" cy="170.8" r="1.35" fill="#121218" />
     <circle cx="420.4" cy="164.4" r="1.35" fill="#121218" />
     <circle cx="420.4" cy="158.0" r="1.35" fill="#121218" />
-    <circle cx="428.8" cy="190.0" r="1.35" fill="#1B1B24" />
-    <circle cx="428.8" cy="183.6" r="1.35" fill="#121218" />
+    <circle cx="428.8" cy="190.0" r="1.85" fill="#B4B4BE" />
+    <circle cx="428.8" cy="183.6" r="1.85" fill="#B4B4BE" />
     <circle cx="428.8" cy="177.2" r="1.35" fill="#121218" />
     <circle cx="428.8" cy="170.8" r="1.35" fill="#121218" />
     <circle cx="428.8" cy="164.4" r="1.35" fill="#121218" />
@@ -388,7 +388,7 @@
     <circle cx="445.6" cy="177.2" r="1.85" fill="#B4B4BE" />
     <circle cx="445.6" cy="170.8" r="1.85" fill="#B4B4BE" />
     <circle cx="445.6" cy="164.4" r="1.85" fill="#FFFFFF" />
-    <circle cx="445.6" cy="158.0" r="1.35" fill="#121218" />
+    <circle cx="445.6" cy="158.0" r="1.85" fill="#D71921" />
     <circle cx="454.0" cy="190.0" r="1.85" fill="#B4B4BE" />
     <circle cx="454.0" cy="183.6" r="1.85" fill="#B4B4BE" />
     <circle cx="454.0" cy="177.2" r="1.85" fill="#B4B4BE" />
@@ -402,5 +402,5 @@
   <!-- Footer -->
   <circle cx="26" cy="220" r="2.5" fill="#D71921" />
   <text x="35" y="223" class="mono-meta">NODE: X7XENON</text>
-  <text x="456" y="223" text-anchor="end" class="mono-meta">HEAD: MERCURY</text>
+  <text x="456" y="223" text-anchor="end" class="mono-meta">HEAD: PIXEL_EDITS</text>
 </svg>
