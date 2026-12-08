@@ -48,7 +48,7 @@
 
   <rect x="330" y="15" width="128" height="24" rx="12" class="pill-bg" />
   <circle cx="343" cy="27" r="2.8" fill="#00E676" class="pulse" />
-  <text x="353" y="30" class="pill-text">SYNC · 2026.12.07</text>
+  <text x="353" y="30" class="pill-text">SYNC · 2026.12.08</text>
 
   <line x1="22" y1="48" x2="458" y2="48" stroke="#181820" stroke-width="1" />
 
@@ -387,7 +387,7 @@
     <circle cx="445.6" cy="183.6" r="1.85" fill="#B4B4BE" />
     <circle cx="445.6" cy="177.2" r="1.85" fill="#B4B4BE" />
     <circle cx="445.6" cy="170.8" r="1.85" fill="#B4B4BE" />
-    <circle cx="445.6" cy="164.4" r="1.85" fill="#FFFFFF" />
+    <circle cx="445.6" cy="164.4" r="1.35" fill="#121218" />
     <circle cx="445.6" cy="158.0" r="1.35" fill="#121218" />
     <circle cx="454.0" cy="190.0" r="1.85" fill="#B4B4BE" />
     <circle cx="454.0" cy="183.6" r="1.85" fill="#B4B4BE" />
